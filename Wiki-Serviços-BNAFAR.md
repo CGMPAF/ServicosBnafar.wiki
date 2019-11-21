@@ -1,0 +1,1 @@
+Encontre aqui todas as informações para integrar com os serviços REST da Base Nacional de Dados de Ações e Serviços da Assistência Farmacêutica (BNAFAR).
