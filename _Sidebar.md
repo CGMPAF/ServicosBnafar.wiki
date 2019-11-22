@@ -9,3 +9,22 @@
 
 ## Solicitação de acesso
 - [Solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
+
+## Manual de Integração
+**Leia os tópico abaixo antes de integrar**
+- [Links de acesso](#)
+- [Regras para integração](#)
+- **Dicionário de dados**
+  - [Posição de estoque](#)
+  - [Entrada](#)
+  - [Saída](#)
+  - [Dispensação](#)
+  - [Avaliação](#)
+  - [Consultas](#)
+- [Mensagens de erro](#)
+
+## Informações adicionais
+- [Site da BNAFAR](#)
+- [FAQ BNAFAR](#)
+- [Contato](#)
+- [Modelo Ofício solicitação acesso](#)
