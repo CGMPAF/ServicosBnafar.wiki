@@ -1,3 +1,3 @@
 * [Home](https://github.com/CGMPAF/ServicosBnafar/wiki/Wiki-Servi%C3%A7os-BNAFAR)
 * [O que é a BNAFAR?](https://github.com/CGMPAF/ServicosBnafar/wiki/O-que-%C3%A9-a-BNAFAR%3F)
-* [Solcitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
+* [Solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
