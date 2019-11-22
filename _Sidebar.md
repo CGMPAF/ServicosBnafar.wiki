@@ -9,7 +9,7 @@
 - [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
 
 ## Manual de Integração
-**Leia os tópico abaixo antes de integrar**
+**Leia os tópicos abaixo antes de integrar**
 - [Links de acesso](#)
 - [Regras para integração](#)
 - **Dicionário de dados**
