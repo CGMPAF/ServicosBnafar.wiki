@@ -1,6 +1,15 @@
 A Base Nacional de Dados de Ações e Serviços da Assistência Farmacêutica no SUS (BNAFAR) é a consolidação dos dados nacionais de posição de estoque, entradas, saídas, avaliações e dispensações realizadas pelos estabelecimentos de saúde dos Municípios, Estados e Distrito Federal para os medicamentos padronizados na Relação Nacional de Medicamentos Essenciais (RENAME). O objetivo da BNAFAR é a formação de base de dados que permita o monitoramento constante e sistemático das políticas de saúde no SUS, envolvendo o Componente Básico da Assistência Farmacêutica, Componente Especializado da Assistência Farmacêutica e o Componente Estratégico da Assistência Farmacêutica.
 
-A BNAFAR foi instituída pela Portaria nº 957/2016/GM/MS e complementada posteriormente pela Portaria nº 938/2017/GM/MS, sendo hoje regulamentada pela Portaria de Consolidação nº 1/MS, de 28/09/2017. Ela é constituída por dados do Sistema Nacional de Gestão da Assistência Farmacêutica (Hórus), serviço de envio de dados (web service) e Sistema Autorizador do Programa Farmácia Popular.
+A BNAFAR foi instituída pela Portaria nº 957/2016/GM/MS e complementada posteriormente pela Portaria nº 938/2017/GM/MS, sendo hoje regulamentada pela Portaria de Consolidação nº 1/MS, de 28/09/2017. Ela é constituída por dados dos sistemas:
+1-	Sistema Nacional de Gestão da Assistência Farmacêutica (Hórus)
+2-	Serviço de envio de dados (web service).
+3-	Sistema Autorizador do Programa Farmácia Popular.
+4-	Sistema Hemovida Web Coagulopatias (HWC).
+5-	Sistema Hemovida Web Hemoglobinopatias (HWH).
+6-	Sistema de Informações de Insumos Estratégicos (SIES).
+7-	Sistema de Administração de Material (SISMAT).
+8-	Sistema de Informação de Tratamentos Especiais de Tuberculose (SITETB).
+9-	Sistema de Controle Logístico de Medicamentos (SICLOM).
 
 Para adequação as normativas descritas nas Portarias acima, os entes federativos que não utilizam o Hórus devem aderir ao referido sistema ou desenvolver solução informatizada para garantir a transmissão dos dados e eventos por meio do web service. Já para o conjunto de dados e eventos referente ao Programa Farmácia Popular do Brasil, esse será incorporado diretamente pelo Ministério da Saúde à BNAFAR.
 
