@@ -4,3 +4,8 @@ Nesse ofício deve ser formalizado o pedido de acesso ao Serviços Bnafar, bem c
 - Nome, UF e código IBGE do Município.
 
 Link de acesso ao FormSUS: http://formsus.datasus.gov.br/site/formulario.php?id_aplicacao=33648
+
+
+***
+
+Pronto, após realizar todos os três passos descritos no tópico [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso) você deverá aguardar que em até 3 dias úteis a solicitação será avaliada pelo Ministério da Saúde.
