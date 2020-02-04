@@ -12,7 +12,7 @@
   - [Envio de Ofício pelo FormSUS](#)
 
 ## Manual de Integração
-**Leia os tópicos abaixo antes de integrar**
+**ATENÇÃO! Leia os tópicos abaixo antes de integrar**
 - [Links de acesso](#)
 - [Regras para integração](#)
 - **Dicionário de dados**
