@@ -7,9 +7,9 @@
 
 ## Solicitação de acesso
 - [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
-  - [Cadastro de novo usuário no SCPA](#)
-  - [Solicitação de perfil no SCPA](#)
-  - [Envio de Ofício pelo FormSUS](#)
+  - [Cadastro de novo usuário no SCPA](https://github.com/CGMPAF/ServicosBnafar/wiki/Cadastro-de-novo-usu%C3%A1rio-no-SCPA)
+  - [Solicitação de perfil no SCPA](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-perfil-no-SCPA)
+  - [Envio de Ofício pelo FormSUS](https://github.com/CGMPAF/ServicosBnafar/wiki/Envio-de-Of%C3%ADcio-pelo-FormSUS)
 
 ## Manual de Integração
 **ATENÇÃO! Leia os tópicos abaixo antes de integrar**
