@@ -7,5 +7,3 @@ Esse wiki foi elaborado pelo [Departamento de Assistência Farmacêutica e Insum
 Diante disso, recomendamos que os profissionais desenvolvedores e os futuros usuários com perfil de transmissão leiam atentamente esse wiki. 
 
 Esse wiki foi elaborado para possuir todas as informações essenciais no que se refere a transmissão de dados para os Serviços Bnafar.
-
-Em caso de 
