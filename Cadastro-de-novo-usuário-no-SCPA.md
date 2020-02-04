@@ -14,8 +14,10 @@ Ao acessar o(s) link(s) acima, o usuário será direcionado para a tela inicial 
 
 **Caso o usuário não possua senha de acesso ao SCPA**, deverá realizar o cadastro de novo usuário, conforme destaque na cor vermelha (2.) na tela acima. Para tanto basta clicar no link “Cadastro de novo usuário”. Ao acessar esse link, o SCPA irá apresentar os campos com os dados cadastrais que devem ser preenchidos pelo novo usuário. Em caso de dúvidas nesse preenchimento, o SCPA disponibiliza um Manual com as instruções de preenchimento, conforme destaque na cor vermelha (2.) na tela acima. 
 
-Por último, após realizar o cadastro, o usuário deverá acessar o link de validação que será enviado automaticamente no e-mail informado durante o cadastro. Em seguida, solicitar a permissão de acesso ao web service, conforme descrito abaixo: 
-Os cadastros de usuários no SCPA são independentes entre os ambientes de homologação e produção, dessa forma caso o usuário queira ter acesso aos dois ambientes será necessário realizar o cadastro de usuário em ambos.
+Por último, após realizar o cadastro, o usuário deverá acessar o link de validação que será enviado automaticamente para o e-mail informado durante o cadastro. Em seguida, deverá solicitar a permissão de acesso ao web service, conforme descrito abaixo: 
 
-Obs: Para a solicitação de perfil de acesso ao ambiente de homologação, o usuário não deverá preencher o campo “Número do Cartão Nacional de Saúde”. Para o ambiente de produção, esse campo deverá ser preenchido.
+
+Obs 1: Os cadastros de usuários no SCPA são independentes entre os ambientes de homologação e produção, dessa forma caso o usuário queira ter acesso aos dois ambientes será necessário realizar o cadastro de usuário em ambos.
+
+Obs 2: Para a solicitação de perfil de acesso ao ambiente de homologação, o usuário não deverá preencher o campo “Número do Cartão Nacional de Saúde”. Para o ambiente de produção, esse campo deverá ser preenchido.
 
