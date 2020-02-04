@@ -8,4 +8,4 @@ Link de acesso ao FormSUS: http://formsus.datasus.gov.br/site/formulario.php?id_
 
 ***
 
-Pronto, após realizar todos os três passos descritos no tópico [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso) você deverá aguardar que em até 3 dias úteis a solicitação será avaliada pelo Ministério da Saúde.
+Pronto, após realizar todos os três passos descritos no tópico [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso) você deverá aguardar que em até 3 dias úteis a sua solicitação será avaliada pelo Ministério da Saúde.
