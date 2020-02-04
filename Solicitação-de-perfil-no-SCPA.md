@@ -1,4 +1,4 @@
-Uma vez já tendo realizado o cadastro de usuário no SCPA, o usuário deverá logar no sistema, nos links descritos no item acima, e clicar no menu “_Solicitar Acesso aos Sistemas_”, conforme abaixo:
+Uma vez já tendo realizado o cadastro de usuário no SCPA, o usuário deverá logar no sistema, nos links descritos no tópico [Cadastro de novo usuário](https://github.com/CGMPAF/ServicosBnafar/wiki/Cadastro-de-novo-usu%C3%A1rio-no-SCPA), e clicar no menu “_Solicitar Acesso aos Sistemas_”, conforme abaixo:
 
 ![solicitar-acesso-sistemas](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/solicitar-acesso-aos-sistemas.png)
 
@@ -12,7 +12,7 @@ Após clicar no menu, o SCPA apresentará uma lista de sistemas. O usuário deve
 ***
 
 
-## ATENÇÃO!!! Leia atentamente esse tópico, pois caso a solicitação não seja realizada em conformidade o perfil não será autorizado.
+## ATENÇÃO!!! Leia atentamente os próximos passos, pois caso a solicitação não seja realizada em conformidade o perfil não será autorizado.
 
 Após clicar no botão “_Avançar_” na tela anterior, o usuário será direcionado para a tela de seleção de perfil de acesso, conforme abaixo.
 
@@ -40,9 +40,9 @@ O usuário deverá selecionar no campo “_Esferas de Atuação_” a opção **
 
 ![esfera-estadual](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-estadual.png)
 
-Posteriormente, o SCPA direcionará o usuário para uma tela destinada a selecionar a UF o qual o usuário deverá enviar as informações pelo web service. Após selecionar a UF, deve-se clicar em finalizar, conforme abaixo:
+Posteriormente, o SCPA direcionará o usuário para uma tela destinada a selecionar a UF o qual o usuário deverá enviar as informações pelo Serviços Bnafar. Após selecionar a UF, deve-se clicar em finalizar, conforme abaixo:
 
-https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-estadual-uf.png
+![esfera-estadual-uf](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-estadual-uf.png)
 
 **2. Caso seja selecionado o perfil “_M - Municipal_”:**
 
@@ -50,7 +50,7 @@ O usuário deverá selecionar no campo “_Esferas de Atuação_” a opção �
 
 ![esfera-municipal](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-municipal.png)
 
-Posteriormente, o SCPA irá direcionar o usuário para uma tela destinada a selecionar o município o qual o usuário deverá enviar as informações pelo web service. Após selecionar o município, deve-se clicar em finalizar, conforme abaixo:
+Posteriormente, o SCPA irá direcionar o usuário para uma tela destinada a selecionar o município o qual o usuário deverá enviar as informações pelo Serviços Bnafar. Após selecionar o município, deve-se clicar em finalizar, conforme abaixo:
 
 ![esfera-municipal-municipio](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-municipal-municipio.png)
 
