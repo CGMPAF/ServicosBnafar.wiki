@@ -54,12 +54,6 @@ Posteriormente, o SCPA irá direcionar o usuário para uma tela destinada a sele
 
 ![esfera-municipal-municipio](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/esfera-municipal-municipio.png)
 
+***
 
-
-
-
-
-
-
-
-
+Após realizar essas ações, o usuário deverá encaminhar o Ofício para o Ministério da Saúde, conforme o tópico [Envio de Ofício pelo FormSUS](https://github.com/CGMPAF/ServicosBnafar/wiki/Envio-de-Of%C3%ADcio-pelo-FormSUS) do wiki.
