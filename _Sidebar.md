@@ -26,6 +26,5 @@
 
 ## Informações adicionais
 - [Site da BNAFAR](#)
-- [FAQ BNAFAR](#)
 - [Contato](#)
 - [Modelo Ofício solicitação acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Modelo-Of%C3%ADcio-solicita%C3%A7%C3%A3o-acesso)
