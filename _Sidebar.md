@@ -31,4 +31,3 @@
 ## Informações adicionais
 - [Site da Bnafar](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados)
 - [Contato](https://github.com/CGMPAF/ServicosBnafar/wiki/Contato)
-- [Modelo Ofício solicitação acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Modelo-Of%C3%ADcio-solicita%C3%A7%C3%A3o-acesso)
