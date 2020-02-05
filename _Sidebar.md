@@ -3,7 +3,11 @@
 
 ## Introdução
 - [Por que criamos esse Wiki](https://github.com/CGMPAF/ServicosBnafar/wiki/Sobre-Wiki)
-- [O que é a BNAFAR?](https://github.com/CGMPAF/ServicosBnafar/wiki/O-que-%C3%A9-a-BNAFAR%3F)
+- [O que é a Bnafar?](https://github.com/CGMPAF/ServicosBnafar/wiki/O-que-%C3%A9-a-BNAFAR%3F)
+
+## FAQ
+- [Bnafar](https://www.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/perguntas-frequentes)
+- [Serviços Bnafar](#)
 
 ## Solicitação de acesso
 - [Tutorial para solicitação de acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-acesso)
@@ -25,6 +29,6 @@
 - [Mensagens de erro](#)
 
 ## Informações adicionais
-- [Site da BNAFAR](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados)
-- [Contato](#)
+- [Site da Bnafar](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados)
+- [Contato](https://github.com/CGMPAF/ServicosBnafar/wiki/Contato)
 - [Modelo Ofício solicitação acesso](https://github.com/CGMPAF/ServicosBnafar/wiki/Modelo-Of%C3%ADcio-solicita%C3%A7%C3%A3o-acesso)
