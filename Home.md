@@ -1,1 +1,1 @@
-![](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/bnafar_capa.jpg)
+![](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/servicos-bnafar-capa.jpg)
