@@ -18,7 +18,7 @@
 ## Manual de Integração
 **ATENÇÃO! Leia os tópicos abaixo antes de integrar**
 - [Links de acesso](#)
-- [Regras para integração](#)
+- **Regras para integração**
   - [Prazos para início da transmissão dos dados](https://github.com/CGMPAF/ServicosBnafar/wiki/Prazos-para-in%C3%ADcio-da-transmiss%C3%A3o-dos-dados)
   - [Prazos para envios, consultas, retificações e exclusões](https://github.com/CGMPAF/ServicosBnafar/wiki/Prazos-para-envios,-consultas,-retifica%C3%A7%C3%B5es-e-exclus%C3%B5es)
 - **Dicionário de dados**
