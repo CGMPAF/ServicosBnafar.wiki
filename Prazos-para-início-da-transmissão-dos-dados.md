@@ -1,3 +1,5 @@
+![prazos_bnafar](https://github.com/CGMPAF/ServicosBnafar/blob/master/image/prazos-bnafar-portaria.png)
+
 A figura acima foi elaborada conforme a Portaria GM/MS nº 1.737. O texto da Portaria está descrito abaixo:
 
 O início da transmissão, pelos estados, Distrito Federal e municípios, dos dados para a Base Nacional de Dados de Ações e Serviços da Assistência Farmacêutica no SUS deverá observar os seguintes prazos, contados a partir de 18 de junho de 2018:
