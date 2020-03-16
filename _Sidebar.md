@@ -15,6 +15,10 @@
   - [Solicitação de perfil no SCPA](https://github.com/CGMPAF/ServicosBnafar/wiki/Solicita%C3%A7%C3%A3o-de-perfil-no-SCPA)
   - [Envio de Ofício pelo FormSUS](https://github.com/CGMPAF/ServicosBnafar/wiki/Envio-de-Of%C3%ADcio-pelo-FormSUS)
 
+## Prazos
+- [Início da transmissão dos dados](#)
+- [Envios, consultas, retificações e exclusões](#)
+
 ## Manual de Integração
 **ATENÇÃO! Leia os tópicos abaixo antes de integrar**
 - [Links de acesso](#)
