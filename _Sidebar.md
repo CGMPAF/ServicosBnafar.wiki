@@ -27,7 +27,7 @@
   - [Códigos de registro](#)
   - [Consultas](#)
   - [Retificações](#)
-  - [Exclusão](#)
+  - [Exclusões](#)
 - **Dicionário de dados**
   - [Posição de estoque](#)
   - [Entrada](#)
