@@ -4,8 +4,8 @@ Código Erro | Descrição Mensagem | Motivo
 ----------- | ------------------ | ------
 MSG01 | Código IBGE inválido. | O código IBGE informado não corresponde a nenhum código de município ou UF. Verifique se foi informado um código com 6 (município ) ou 2 (UF) dígitos. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
 MSG02 | O usuário autenticado não pode executar requisições para o código IBGE {código IBGE}. | O serviço verificou qual ente que usuário possui perfil autorizado no SCPA (Sistema de Cadastro e Permissão de Acesso do Ministério da Saúde). A partir dessa informação as inconsistências podem ocorrer devido: <ul><li>Foi informado o código IBGE de um ente federado distinto do vinculado no SCPA.</li><li>Foi informado um código CNES (Cadastro Nacional de Estabelecimentos de Saúde) de um estabelecimento de saúde situado em outro município/estado distinto do qual o usuário possui perfil no SCPA. Essa verificação é realizada após a consulta do município de endereço do estabelecimento no CNES. A consulta pode ser realizada nesse [link](http://cnes.datasus.gov.br/).</li>
-MSG03 | O código IBGE do Município é inválido. | 
-MSG04 | O código IBGE da UF é inválido. | 
+MSG03 | O código IBGE do Município é inválido. | O código IBGE enviado não corresponde a nenhum código de município. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
+MSG04 | O código IBGE da UF é inválido. | O código IBGE enviado não corresponde a nenhum código de UF. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php).
 MSG06 | O estabelecimento informado não consta no CNES. | 
 MSG07 | O CNES não está cadastrado no Código IBGE informado. | 
 MSG08 | Informação inválida conforme domínios do campo. | 
