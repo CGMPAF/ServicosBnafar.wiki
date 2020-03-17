@@ -35,7 +35,7 @@
   - [Dispensação](#)
   - [Avaliação](#)
   - [Consultas](#)
-- [Mensagens de erro](#)
+- [Mensagens de erro](https://github.com/CGMPAF/ServicosBnafar/wiki/Mensagens-de-erro)
 
 ## Informações adicionais
 - [Site da Bnafar](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados)
