@@ -3,50 +3,54 @@ Segue especificado abaixo as mensagens de erro que o serviço pode retornar aos 
 Código Erro | Descrição Mensagem | Motivo
 ----------- | ------------------ | ------
 MSG01 | Código IBGE inválido. | 
-MSG02 | 
-MSG03 | 
-MSG04 | 
-MSG06 | 
-MSG07 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
-MSG08 | 
+MSG02 | O usuário autenticado não pode executar requisições para o código IBGE {código IBGE}. | 
+MSG03 | O código IBGE do Município é inválido. | 
+MSG04 | O código IBGE da UF é inválido. | 
+MSG06 | O estabelecimento informado não consta no CNES. | 
+MSG07 | O CNES não está cadastrado no Código IBGE informado. | 
+MSG08 | Informação inválida conforme domínios do campo. | 
+MSG09 | Para o item {item} o Número do produto é inválido. | 
+MSG10 | Para o item {item} o Programa de Saúde é inválido. | 
+MSG11 | A data informada não pode ser superior à data atual. | 
+MSG12 | O CNPJ não consta no cadastro da Receita Federal. | 
+MSG13 | Os campos CNPJ do Fabricante e Fabricante Internacional não podem ser preenchidos simultaneamente e/ou não foram informados. | 
+MSG14 | O tipo de entrada é inválido. | 
+MSG15 | O registro já consta na base de dados com o código de registro {código de registro}. | 
+MSG16 | O prazo para inclusão desse registro foi expirado em {dd/mm/aaaa}. | 
+MSG17 | O prazo para retificação desse registro foi expirado em {dd/mm/aaaa}. | 
+MSG18 | O prazo para exclusão desse registro foi expirado em {aa/mm/aaaa}. | 
+MSG19 | Protocolo não encontrado. | 
+MSG20 | Registro não encontrado. | 
+MSG21 | O tipo de saída é inválido. | 
+MSG24 | Para {campo} o CNS não foi encontrado no CADSUS. | 
+MSG26 | O CNES é obrigatório para produtos do tipo básico (B), especializado (E) e estratégico (S). | 
+MSG27 | O campo <nome do campo> é de preenchimento obrigatório quando o produto é do tipo especializado. | 
+MSG28 | O CRM/UF do {campo} não foi encontrado. | 
+MSG29 | O CRM/UF do {campo} não foi encontrado. | 
+MSG30 | Para o item {item} o Número do procedimento não foi encontrado. | 
+MSG31 | O usuário autenticado não tem acesso às requisições de Avaliação. | 
+MSG33 | Para {campo} o CPF não foi encontrado na base de dados da Receita Federal. | 
+MSG34 | A Unidade de Dose informada é inválida. | 
+MSG37 | Parâmetros de data informados incorretamente. | 
+MSG38 | Informe ao menos um parâmetro além do Ente Federativo na requisição. | 
+MSG39 | Para inclusão não deve ser informado o identificador do registro. | 
+MSG40 | Há óbito declarado para {campo} informado. | 
+MSG41 | O campo <nome do campo> é de preenchimento obrigatório quando o produto for a base de talidomida. | 
+MSG42 | Para o {campo} os campos CNS/CPF e Número de registro profissional/UF não podem ser preenchidos simultaneamente e/ou não foram informados. | 
+MSG43 | Identificador de envio múltiplo não encontrado. | 
+MSG44 | O Serviço {nome do portfólio} está indisponível. | 
+MSG45 | Não é permitida a inclusão de mais de 60 itens. | 
+MSG46 | Não é permitida a inclusão de mais de 20 itens. | 
+MSG47 | Todos os itens informados possuem inconsistências, portanto, o registro não foi incluído. Verifique a lista de erros. | 
+MSG48 | Identificação do Distribuidor inválida. | 
+MSG50 | Identificação do Estabelecimento de Destino inválida. | 
+MSG51 | O ente federativo informado não é o mesmo do(s) dado(s) cadastrado(s). | 
+MSG52 | Para inclusão não deve ser informado o identificador do item. | 
+MSG53 | Identificador do Item {código do item} não encontrado. | 
+MSG54 | O item {código do item} não pertence ao registro. | 
+MSG55 | Para {campo} é obrigatório informar no mínimo o CPF ou CNS. | 
+MSG57 | Para {campo} o CPF informado é diferente do CPF vinculado ao cartão. | 
+MSG58 | Para {campo} o CNS informado é diferente do CNS no CADSUS. | 
+MSG59 | Para o item {item} o CNPJ não consta no cadastro da Receita Federal. | 
+MSG60 | Para o item {item} o estabelecimento informado CNES não consta no cadastro da Receita Federal. | 
 
