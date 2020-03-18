@@ -11,8 +11,8 @@ MSG07 | O CNES não está cadastrado no Código IBGE informado. | Foi informado 
 MSG08 | Informação inválida conforme domínios do campo. | 
 MSG09 | Para o item {item} o Número do produto é inválido. | 
 MSG10 | Para o item {item} o Programa de Saúde é inválido. | 
-MSG11 | A data informada não pode ser superior à data atual. | 
-MSG12 | O CNPJ não consta no cadastro da Receita Federal. | 
+MSG11 | A data informada não pode ser superior à data atual. | Para determinados campos, o web service critica o recebimento de datas futuras, como por exemplo a data de recebimento de uma entrada de produto.
+MSG12 | O CNPJ não consta no cadastro da Receita Federal. | O CNPJ (Cadastro Nacional de Pessoa Jurídica) enviado para o web service foi consultado na base de dados da Receita Federal no Datasus e o mesmo não foi localizado.
 MSG13 | Os campos CNPJ do Fabricante e Fabricante Internacional não podem ser preenchidos simultaneamente e/ou não foram informados. | 
 MSG14 | O tipo de entrada é inválido. | 
 MSG15 | O registro já consta na base de dados com o código de registro {código de registro}. | 
