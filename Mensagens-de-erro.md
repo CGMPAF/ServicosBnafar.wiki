@@ -24,11 +24,11 @@ Código Erro | Descrição Mensagem | Motivo
 **MSG21** | O tipo de saída é inválido. | 
 **MSG24** | Para {campo} o CNS não foi encontrado no CADSUS. | 
 **MSG26** | O CNES é obrigatório para produtos do tipo básico (B), especializado (E) e estratégico (S). | 
-**MSG27** | O campo <nome do campo> é de preenchimento obrigatório quando o produto é do tipo especializado. | 
+**MSG27** | O campo <nome do campo> é de preenchimento obrigatório quando o produto é do tipo especializado. | É necessário informar alguns campos de forma obrigatória para transmitir os dados de dispensação dos medicamentos do Componente Especializado da Assistência Farmacêutica (CEAF ). Verifique [aqui (AJUSTE)](WWW.SAUDE.GOV.BR) o dicionário de dados com os campos obrigatórios para os produtos do tipo 'E'.
 **MSG28** | O CRM/UF do {campo} não foi encontrado. | 
 **MSG29** | O CRM/UF do {campo} não foi encontrado. | 
-**MSG30** | Para o item {item} o Número do procedimento não foi encontrado. | 
-**MSG31** | O usuário autenticado não tem acesso às requisições de Avaliação. | 
+**MSG30** | Para o item {item} o Número do procedimento não foi encontrado. | O código SIGTAP (Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS) enviado para o serviço foi consultado na base de dados do SIGTAP no Datasus e o mesmo não foi localizado. Verifique se o mesmo foi enviado com o dígito verificador. Consulte [aqui](http://sigtap.datasus.gov.br/ ) o código do procedimento correto.
+**MSG31** | O usuário autenticado não tem acesso às requisições de Avaliação. | O serviço verificou que o usuário cadastrado no SCPA (Sistema de Cadastro e Permissão de Acesso do Ministério da Saúde) está vinculado a um município. Contudo, somente usuários com perfil estadual (vinculados a uma UF) no SCPA podem enviar dados de avaliação do Componente Especializado da Assistência Farmacêutica (CEAF).
 **MSG33** | Para {campo} o CPF não foi encontrado na base de dados da Receita Federal. | 
 **MSG34** | A Unidade de Dose informada é inválida. | 
 **MSG37** | Parâmetros de data informados incorretamente. | 
