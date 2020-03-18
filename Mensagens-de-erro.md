@@ -2,9 +2,9 @@ Segue especificado abaixo as mensagens de erro que o serviço pode retornar aos 
 
 Código Erro | Descrição Mensagem | Motivo
 ----------- | ------------------ | ------
-MSG01 | Código IBGE inválido. | O código IBGE informado não corresponde a nenhum código de município ou UF. Verifique se foi informado um código com 6 (município ) ou 2 (UF) dígitos. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
-MSG02 | O usuário autenticado não pode executar requisições para o código IBGE {código IBGE}. | Foi informado o código IBGE de um ente federado distinto do perfil que o usuário possui autorizado no SCPA (Sistema de Cadastro e Permissão de Acesso do Ministério da Saúde).
-MSG03 | O código IBGE do Município é inválido. | O código IBGE enviado não corresponde a nenhum código de município. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
+**MSG01** | Código IBGE inválido. | O código IBGE informado não corresponde a nenhum código de município ou UF. Verifique se foi informado um código com 6 (município ) ou 2 (UF) dígitos. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
+**MSG02 **| O usuário autenticado não pode executar requisições para o código IBGE {código IBGE}. | Foi informado o código IBGE de um ente federado distinto do perfil que o usuário possui autorizado no SCPA (Sistema de Cadastro e Permissão de Acesso do Ministério da Saúde).
+**MSG03 **| O código IBGE do Município é inválido. | O código IBGE enviado não corresponde a nenhum código de município. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php), lembrando que o município deve ser informado sem o dígito verificador.
 MSG04 | O código IBGE da UF é inválido. | O código IBGE enviado não corresponde a nenhum código de UF. Consulte os códigos IBGE nesse [link](https://www.ibge.gov.br/explica/codigos-dos-municipios.php).
 MSG06 | O estabelecimento informado não consta no CNES. | O código CNES (Cadastro Nacional de Estabelecimentos de Saúde) enviado foi consultado na base de dados do CNES no Datasus e o mesmo não foi localizado. Consulte o CNES correto nesse [link](http://cnes.datasus.gov.br/).
 MSG07 | O CNES não está cadastrado no Código IBGE informado. | Foi informado um código CNES (Cadastro Nacional de Estabelecimentos de Saúde) de um estabelecimento de saúde situado em outro município/estado distinto do qual o usuário possui perfil autorizado no SCPA. Essa verificação é realizada após a consulta do município de endereço do estabelecimento no CNES. A consulta pode ser realizada nesse [link](http://cnes.datasus.gov.br/).
@@ -15,11 +15,11 @@ MSG11 | A data informada não pode ser superior à data atual. | Para determinad
 MSG12 | O CNPJ não consta no cadastro da Receita Federal. | O CNPJ (Cadastro Nacional de Pessoa Jurídica) enviado para o web service foi consultado na base de dados da Receita Federal no Datasus e o mesmo não foi localizado.
 MSG13 | Os campos CNPJ do Fabricante e Fabricante Internacional não podem ser preenchidos simultaneamente e/ou não foram informados. | 
 MSG14 | O tipo de entrada é inválido. | 
-MSG15 | O registro já consta na base de dados com o código de registro {código de registro}. | 
-MSG16 | O prazo para inclusão desse registro foi expirado em {dd/mm/aaaa}. | 
-MSG17 | O prazo para retificação desse registro foi expirado em {dd/mm/aaaa}. | 
-MSG18 | O prazo para exclusão desse registro foi expirado em {aa/mm/aaaa}. | 
-MSG19 | Protocolo não encontrado. | 
+MSG15 | O registro já consta na base de dados com o código de registro {código de registro}. | O serviço verificou que o registro enviado já foi encaminhado anteriormente pelo usuário. Nesse caso, trata-se de um registro duplicado que o usuário enviou para o web service. Isso ocorre quando todos os campos de um registro são iguais aos outros de um registro anterior. 
+MSG16 | O prazo para inclusão desse registro foi expirado em {dd/mm/aaaa}. | O serviço verificou que o usuário enviou uma requisição fora do prazo permitido. Consulte [aqui](https://github.com/CGMPAF/ServicosBnafar/wiki/Prazos-para-envios,-consultas,-retifica%C3%A7%C3%B5es-e-exclus%C3%B5es) os prazos para enviar os dados.
+MSG17 | O prazo para retificação desse registro foi expirado em {dd/mm/aaaa}. | O serviço verificou que o usuário enviou uma requisição fora do prazo permitido. Consulte [aqui](https://github.com/CGMPAF/ServicosBnafar/wiki/Prazos-para-envios,-consultas,-retifica%C3%A7%C3%B5es-e-exclus%C3%B5es) os prazos para retificar os dados.
+MSG18 | O prazo para exclusão desse registro foi expirado em {aa/mm/aaaa}. | O serviço verificou que o usuário enviou uma requisição fora do prazo permitido. Consulte [aqui](https://github.com/CGMPAF/ServicosBnafar/wiki/Prazos-para-envios,-consultas,-retifica%C3%A7%C3%B5es-e-exclus%C3%B5es) os prazos para excluir os dados.
+MSG19 | Protocolo não encontrado. | O serviço verificou que o número de protocolo consultado não existe na base de dados. Verifique se o protocolo já foi excluído ou retificado. 
 MSG20 | Registro não encontrado. | 
 MSG21 | O tipo de saída é inválido. | 
 MSG24 | Para {campo} o CNS não foi encontrado no CADSUS. | 
