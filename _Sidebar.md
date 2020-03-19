@@ -35,7 +35,7 @@
   - [Dispensação](#)
   - [Avaliação](#)
   - [Consultas](#)
-- [Domínios](#)
+- [Domínios](https://github.com/CGMPAF/ServicosBnafar/wiki/Dom%C3%ADnios)
 - [Mensagens de erro](https://github.com/CGMPAF/ServicosBnafar/wiki/Mensagens-de-erro)
 
 ## Informações adicionais
