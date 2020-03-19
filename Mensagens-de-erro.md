@@ -31,17 +31,17 @@ Código Erro | Descrição Mensagem | Motivo
 **MSG31** | O usuário autenticado não tem acesso às requisições de Avaliação. | O serviço verificou que o usuário cadastrado no SCPA (Sistema de Cadastro e Permissão de Acesso do Ministério da Saúde) está vinculado a um município. Contudo, somente usuários com perfil estadual (vinculados a uma UF) no SCPA podem enviar dados de avaliação do Componente Especializado da Assistência Farmacêutica (CEAF).
 **MSG33** | Para {campo} o CPF não foi encontrado na base de dados da Receita Federal. | 
 **MSG34** | A Unidade de Dose informada é inválida. | 
-**MSG37** | Parâmetros de data informados incorretamente. | 
-**MSG38** | Informe ao menos um parâmetro além do Ente Federativo na requisição. | 
+**MSG37** | Parâmetros de data informados incorretamente. | O serviço verificou que foi informada apenas uma data ou que a data inicial é posterior a data inicial.
+**MSG38** | Informe ao menos um parâmetro além do Ente Federativo na requisição. | O serviço verificou a necessidade de inclusão de algum filtro para realizar a exclusão dos registros.
 **MSG39** | Para inclusão não deve ser informado o identificador do registro. | 
 **MSG40** | Há óbito declarado para {campo} informado. | 
-**MSG41** | O campo <nome do campo> é de preenchimento obrigatório quando o produto for a base de talidomida. | 
-**MSG42** | Para o {campo} os campos CNS/CPF e Número de registro profissional/UF não podem ser preenchidos simultaneamente e/ou não foram informados. | 
+**MSG41** | O campo <nome do campo> é de preenchimento obrigatório quando o produto for a base de talidomida. | Na dispensação, os campos de notificação, cid-10 e blocos posologia, profissional dispensador, profissional prescritor serão obrigatórios quando o número do produto for “BR0272846U0042”, conforme RDC 11/2011.
+**MSG42** | Para o {campo} os campos CNS/CPF e Número de registro profissional/UF não podem ser preenchidos simultaneamente e/ou não foram informados. | O profissional deve ser identificado pelo CNS/CPF ou então pelo número do Conselho/UF. Verifique o preenchimento dos campos.
 **MSG43** | Identificador de envio múltiplo não encontrado. | 
-**MSG44** | O Serviço {nome do portfólio} está indisponível. | 
-**MSG45** | Não é permitida a inclusão de mais de 60 itens. | 
-**MSG46** | Não é permitida a inclusão de mais de 20 itens. | 
-**MSG47** | Todos os itens informados possuem inconsistências, portanto, o registro não foi incluído. Verifique a lista de erros. | 
+**MSG44** | O Serviço {nome do portfólio} está indisponível. | O web service precisou realizar alguma validação em outro serviço (ex: CNS ou CNES) e o mesmo encontrava-se indisponível.
+**MSG45** | Não é permitida a inclusão de mais de 60 itens. | O serviço aceita o envio de até 60 produtos para cada registro de Entrada, Posição de Estoque e Saída.
+**MSG46** | Não é permitida a inclusão de mais de 20 itens. | O serviço aceita o envio de até 20 produtos para cada registro de Dispensação e Avaliação.
+**MSG47** | Todos os itens informados possuem inconsistências, portanto, o registro não foi incluído. Verifique a lista de erros. | O serviço gerou inconsistência para todos os itens do registro. Dessa forma, as informações dos itens e do registro não foram salvas.
 **MSG48** | Identificação do Distribuidor inválida. | 
 **MSG50** | Identificação do Estabelecimento de Destino inválida. | 
 **MSG51** | O ente federativo informado não é o mesmo do(s) dado(s) cadastrado(s). | 
