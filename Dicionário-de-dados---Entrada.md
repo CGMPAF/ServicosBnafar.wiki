@@ -9,7 +9,7 @@
    4. **[1..N]** – indica que o elemento é obrigatório, deve aparecer uma vez e pode ocorrer várias vezes.
 4. **Tamanho:** são utilizadas para garantir a exatidão e consistência dos dados. O domínio indica os possíveis valores de um atributo. 
 5. **Mensagem (MSG):** mensagem a ser apresentada quando ocorrer uma inconsistência frente a uma validação. As mensagens previstas estão descritas [aqui](https://github.com/CGMPAF/ServicosBnafar/wiki/Mensagens-de-erro).
-6. **Domínio (DOM):** possíveis valores para o campo.
+6. **Domínio (DOM):** possíveis valores para o campo. Os domínios podem ser consultados [aqui](https://github.com/CGMPAF/ServicosBnafar/wiki/Dom%C3%ADnios).
 7. **Descrição:** informações adicionais sobre o campo.
 
 # Descrição dos campos
