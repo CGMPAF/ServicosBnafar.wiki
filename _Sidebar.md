@@ -30,7 +30,7 @@
   - [Exclusões](#)
 - **Dicionário de dados**
   - [Posição de estoque](#)
-  - [Entrada](#)
+  - [Entrada](https://github.com/CGMPAF/ServicosBnafar/wiki/Dicion%C3%A1rio-de-dados---Entrada#)
   - [Saída](#)
   - [Dispensação](#)
   - [Avaliação](#)
