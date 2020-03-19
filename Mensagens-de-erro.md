@@ -41,11 +41,11 @@ Código Erro | Descrição Mensagem | Motivo
 **MSG44** | O Serviço {nome do portfólio} está indisponível. | O web service precisou realizar alguma validação em outro serviço (ex: CNS ou CNES) e o mesmo encontrava-se indisponível.
 **MSG45** | Não é permitida a inclusão de mais de 60 itens. | O serviço aceita o envio de até 60 produtos para cada registro de Entrada, Posição de Estoque e Saída.
 **MSG46** | Não é permitida a inclusão de mais de 20 itens. | O serviço aceita o envio de até 20 produtos para cada registro de Dispensação e Avaliação.
-**MSG47** | Todos os itens informados possuem inconsistências, portanto, o registro não foi incluído. Verifique a lista de erros. | O serviço gerou inconsistência para todos os itens do registro. Dessa forma, as informações dos itens e do registro não foram salvas.
+**MSG47** | Todos os itens informados possuem inconsistências, portanto, o registro não foi incluído. Verifique a lista de erros. | O serviço gerou inconsistência para todos os itens do registro. Dessa forma, as informações gerais do registro não foram salvas.
 **MSG48** | Identificação do Distribuidor inválida. | 
 **MSG50** | Identificação do Estabelecimento de Destino inválida. | 
-**MSG51** | O ente federativo informado não é o mesmo do(s) dado(s) cadastrado(s). | 
-**MSG52** | Para inclusão não deve ser informado o identificador do item. | 
+**MSG51** | O ente federativo informado não é o mesmo do(s) dado(s) cadastrado(s). | O serviço verificou que ao ser realizada uma alteração, consulta ou exclusão o código do ente federativo informado foi diferente do registro cadastrado.
+**MSG52** | Para inclusão não deve ser informado o identificador do item. | O código do item é o identificador gerado pelo serviço na operação de inclusão. Portanto, não deve constar nos parâmetros de entrada da operação de inclusão, apenas na alteração.
 **MSG53** | Identificador do Item {código do item} não encontrado. | 
 **MSG54** | O item {código do item} não pertence ao registro. | 
 **MSG55** | Para {campo} é obrigatório informar no mínimo o CPF ou CNS. | 
