@@ -13,20 +13,26 @@
 7. **Descrição:** informações adicionais sobre o parâmetro.
 
 # Descrição dos campos
-### URI
+### 1. URI
 /PRODUTO/IBGE/{CODIGOIBGE}/ENTRADA
 Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
 ----------------- | ---- | ------------- | ------- | --- | --- | ---------
 **CODIGOIBGE** | Numérico | 1..1 | Apenas 2 ou apenas 6 | N/A | N/A | Código IBGE do Estado ou Município responsável pelo envio.
 
-### Body (JSON)
+### 2. Body (JSON)
 Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
 ----------------- | ---- | ------------- | ------- | --- | --- | ---------
 **codigo** | Numérico | 0..1 | 15 | N/A | N/A | Identificador criado na base de dados para a inclusão realizada e retornado pelo serviço. Parâmetro deve ser transmitido apenas para os serviços de alteração ou exclusão.
-<<**estabelecimento**>> | | | | | | 
+
+2.1. Atributo: estabelecimento
+Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
+----------------- | ---- | ------------- | ------- | --- | --- | ---------
 **cnes** | Numérico | 1..1 | 7 | MSG06, MSG07, MSG44 | N/A | Código do estabelecimento no Cadastro Nacional de Estabelecimentos de Saúde (CNES).
 **tipo** | Numérico | 1..1 | 1 | MSG08 | DM02 | Tipo do estabelecimento.
-<<**caracterizacao**>> | | | | | | 
+
+2.2. Atributo: caracterizacao
+Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
+----------------- | ---- | ------------- | ------- | --- | --- | ---------
 **cnesCnpjDistribuidor** | Numérico | 1..1 | 7 | MSG06, MSG07, MSG44 | N/A | Código do estabelecimento no Cadastro Nacional de Estabelecimentos de Saúde (CNES).
 **codigoOrigem** | Numérico | 1..1 | 100 | N/A | N/A | Código do registro do item na base do consumidor.
 **dataEntrada** | Data | 1..1 | N/A | MSG11, MSG16, MSG17, MSG18 | N/A | Data de entrada do(s) produto(s) no estabelecimento (YYYY-MM-DD).
