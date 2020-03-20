@@ -38,7 +38,10 @@ Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
 **dataEntrada** | Data | 1..1 | N/A | MSG11, MSG16, MSG17, MSG18 | N/A | Data de entrada do(s) produto(s) no estabelecimento (YYYY-MM-DD).
 **numeroDocumento** | Alfanumérico | 1..1 | 100 | N/A | N/A | Campo com identificação do documento que oficializa a entrada (Número de Nota Fiscal, Número de guia de remessa, entre outros).
 **tipoEntrada** | Numérico | 1..1 | 7 | MSG14 | DOMxx | Tipo de entrada do produto no estoque.
-<<**itens**>> | | | | | | 
+
+2.2. Atributo: itens
+Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
+----------------- | ---- | ------------- | ------- | --- | --- | ---------
 **tipoProduto** | | | | | | 
 **codigo** | | | | | | 
 **codigoOrigem** | | | | | | 
