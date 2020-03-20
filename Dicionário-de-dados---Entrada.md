@@ -42,7 +42,6 @@ Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
 2.2. Atributo: itens
 Nome do parâmetro | Tipo | Cardinalidade | Tamanho | MSG | DOM | Descrição
 ----------------- | ---- | ------------- | ------- | --- | --- | ---------
-**tipoProduto** | | | | | | 
 **codigo** | | | | | | 
 **codigoOrigem** | | | | | | 
 **siglaProgramaSaude** | | | | | | 
