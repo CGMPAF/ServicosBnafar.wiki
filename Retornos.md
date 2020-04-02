@@ -39,3 +39,20 @@
     ]
 }
 ```
+
+4. Violação de regra negocial (422)
+```ruby
+{
+    "http-status": 422,
+    "recurso-api": "POST:/bnafar/produto/ibge/41/entrada/",
+    "erro-causa": "NegocioException",
+    "erro-mensagem": "Business",
+    "mensagem-negocio": "A solicitação não atende aos requisitos negociais definidos",
+    "exceptions": [
+        {
+            "codigo": "MSG07",
+            "mensagem": "O CNES não está cadastrado no Código IBGE informado."
+        }
+    ]
+} 
+```
