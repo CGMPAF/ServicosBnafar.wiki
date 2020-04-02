@@ -56,3 +56,14 @@
     ]
 } 
 ```
+
+5. Perfil não autorizado para o município ou estado (401) 
+```ruby
+{
+    "timestamp": "2020-04-02T14:47:38Z",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "MSG02 - O usuário autenticado não pode executar requisições para o Código IBGE 11.",
+    "path": "/bnafar/produto/ibge/11/saida/"
+}
+```
