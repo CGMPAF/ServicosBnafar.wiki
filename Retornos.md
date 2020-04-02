@@ -1,0 +1,41 @@
+1. Token inválido (401)
+```ruby
+{
+    "error": "invalid_token",
+    "error_description": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX25hbWUiOiIwNTYwMzU5NDk3NyIsImF1dGhvcml0aWVzIjpbIlJPTEVfV1MtQk5EQUZfVVNVV1MiLCJST0xFX1dTLUJOREFGIl0sImp0aSI6ImNjYTRkYjhhLTBlMjAtNGFjYi1iMjc5LTlmYzg0YmQxYzIyMCIsImNsaWVudF9pZCI6IkhPUlVTV1NCIiwic2NvcGUiOlsiQ05TRElHSVRBTCIsIkdPVkJSIiwiU0NQQSJdLCJvcmdhbml6YXRpb24iOiJEQVRBU1VTIn0.rprMBgUyuzM3gZ1Wn_dsbkhji_apzanW_BMkDKoQ4jE."
+}
+```
+
+2. Token ausente (403)
+```ruby
+{
+    "timestamp": "2020-04-01T18:58:41Z",
+    "status": 403,
+    "error": "Forbidden",
+    "message": "Access Denied",
+    "path": "/bnafar/produto/ibge/23/entrada/"
+}
+```
+
+3. Violação do contrato (400)
+```ruby
+{
+    "http-status": 400,
+    "recurso-api": "POST:/bnafar/produto/ibge/41/entrada/",
+    "erro-causa": "MethodArgumentNotValidException",
+    "erro-mensagem": "Validator",
+    "mensagem-negocio": "Validações gerais de campos",
+    "exceptions": [
+        {
+            "codigo": "NotNull",
+            "mensagem": "Não deve ser nulo",
+            "caminho": "itens[0].dataValidade"
+        },
+        {
+            "codigo": "NotBlank",
+            "mensagem": "Não deve estar em branco",
+            "caminho": "itens[0].lote"
+        }
+    ]
+}
+```
