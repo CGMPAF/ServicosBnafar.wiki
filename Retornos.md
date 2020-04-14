@@ -67,3 +67,11 @@
     "path": "/bnafar/produto/ibge/11/saida/"
 }
 ```
+
+***
+
+### Códigos exceptions violação contrato 
+Código | Motivo 
+----------------- | ---- 
+**JsonParse** | Json transmitido mal formatado.
+**InvalidFormat** | Campo com formato/carácter não permitido.
