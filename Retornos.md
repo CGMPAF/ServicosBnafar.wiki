@@ -67,3 +67,19 @@
     "path": "/bnafar/produto/ibge/11/saida/"
 }
 ```
+
+5. Ausência de parâmetro (id) na URL (405) 
+```ruby
+{
+    "http-status": 405,
+    "recurso-api": "DELETE:/bnafar/produto/ibge/11/dispensacao/",
+    "erro-causa": "HttpRequestMethodNotSupportedException",
+    "erro-mensagem": "",
+    "mensagem-negocio": "",
+    "exceptions": [
+        {
+            "mensagem": "Request method 'DELETE' not supported"
+        }
+    ]
+}
+```
