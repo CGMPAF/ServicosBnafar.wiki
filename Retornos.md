@@ -68,7 +68,7 @@
 }
 ```
 
-5. Ausência de parâmetro (id) na URL (405) 
+6. Ausência de parâmetro (id) na URL (405) 
 ```ruby
 {
     "http-status": 405,
