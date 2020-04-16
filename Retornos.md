@@ -83,3 +83,19 @@
     ]
 }
 ```
+6. Erro interno do serviço (500) 
+```ruby
+{
+    "http-status": 500,
+    "recurso-api": "POST:/bnafar/produto/ibge/53/posicao-estoque/",
+    "erro-causa": "InfraException",
+    "erro-mensagem": "Infraestrutura",
+    "mensagem-negocio": "Ocorreu um erro inesperado",
+    "exceptions": [
+        {
+            "codigo": "MSG44",
+            "mensagem": "O Serviço http://servicosinternosdev.saude.gov está indisponível."
+        }
+    ]
+}
+```
