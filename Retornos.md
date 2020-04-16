@@ -99,3 +99,12 @@
     ]
 }
 ```
+```ruby
+{
+    "timestamp": "2020-04-16T17:42:00Z",
+    "status": 500,
+    "error": "Internal Server Error",
+    "message": "Transaction was rolled back in a different thread!; nested exception is org.hibernate.HibernateException: Transaction was rolled back in a different thread!",
+    "path": "/bnafar/produto/ibge/53/dispensacao/"
+}
+```
